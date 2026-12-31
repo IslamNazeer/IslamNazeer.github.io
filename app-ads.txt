@@ -1,0 +1,17 @@
+# IHAA IPTV — app-ads.txt
+# © 2026 Islam Nazeer · Islam.Nazeer@outlook.com · +201024903869
+#
+# WHAT TO DO:
+# 1. Replace pub-XXXXXXXXXXXXXXXX below with your real AdMob publisher ID
+#    (AdMob -> Settings -> Account information). Keep everything else on
+#    the line exactly as it is. Example shape: pub-1234567890123456
+# 2. Host this file at the ROOT of the developer website domain declared
+#    in your Google Play listing, so it is reachable at:
+#        https://islamnazeer.github.io/app-ads.txt
+#    (root only — not in a subfolder, no login, plain text)
+# 3. Wait for Google to crawl it (up to ~24 hours), then check the
+#    app-ads.txt status in AdMob. See ihaa-android/ADS.md section 6.
+#
+# Until the X's are replaced and the file is hosted at the domain root,
+# AdMob cannot verify you and ad revenue will be reduced.
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
