@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080, initial-scale=1">
+<title>IHAA IPTV — Web Player</title>
+<meta name="description" content="IHAA IPTV web player for your own Xtream/M3U playlist. No channels included.">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand"><img src="assets/logo.png" alt=""><span>IHAA IPTV</span></div>
+    <nav id="nav"></nav>
+    <div class="side-foot" id="sideFoot"></div>
+  </aside>
+  <main id="main">
+    <section id="hero">
+      <img id="heroImg" alt="">
+      <div class="hero-shade"></div>
+      <div class="hero-text">
+        <h1 id="heroTitle">IHAA IPTV</h1>
+        <p id="heroMeta"></p>
+        <p id="heroEpg"></p>
+        <div class="hero-actions">
+          <button id="heroPlay" data-focus="1" class="btn primary"></button>
+          <button id="heroFav" data-focus="1" class="btn"></button>
+        </div>
+      </div>
+    </section>
+    <section id="content">
+      <div id="cats"></div>
+      <div id="rows"></div>
+      <div id="panel"></div>
+    </section>
+  </main>
+  <div id="toast"></div>
+</div>
+
+<div id="playerView" class="hidden">
+  <object id="avplay" type="application/avplay"></object>
+  <video id="video" autoplay playsinline></video>
+  <div id="playerShade"></div>
+  <div id="playerTop"><span id="playerTitle"></span><span id="playerEpg"></span></div>
+  <div id="buffering" class="hidden"><div class="spinner"></div><span id="bufferingText"></span></div>
+  <div id="playerError" class="hidden">
+    <p id="playerErrorText"></p>
+    <button id="playerRetry" data-focus="1" class="btn primary"></button>
+    <button id="playerClose" data-focus="1" class="btn"></button>
+  </div>
+  <div id="playerControls">
+    <div id="seekRow">
+      <span id="timePos">0:00</span>
+      <div id="seekBar" data-focus="1" tabindex="-1"><div id="seekFill"></div></div>
+      <span id="timeDur">0:00</span>
+    </div>
+    <div id="controlRow">
+      <button id="btnBack10" data-focus="1" class="btn">-10s</button>
+      <button id="btnPlay" data-focus="1" class="btn primary">⏸</button>
+      <button id="btnFwd10" data-focus="1" class="btn">+10s</button>
+      <button id="btnAudio" data-focus="1" class="btn"></button>
+      <button id="btnSubs" data-focus="1" class="btn"></button>
+      <button id="btnAspect" data-focus="1" class="btn"></button>
+    </div>
+  </div>
+  <div id="trackMenu" class="hidden"></div>
+  <div id="adOverlay" class="hidden">
+    <span id="adLabel">Ad</span>
+    <span id="adCountdown"></span>
+    <button id="adSkip" data-focus="1" class="btn hidden"></button>
+  </div>
+</div>
+
+<script src="js/hls.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/player.js"></script>
+<script src="js/ads.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
